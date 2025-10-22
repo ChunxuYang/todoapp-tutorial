@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 async function initDatabase() {
-  const connectionString = process.env.DATABASE_URL || 'postgres://chunxuyang:insecurepassword@127.0.0.1:5432/augi_tutorial_todo';
+  const connectionString = process.env.DATABASE_URL;
   const pool = new Pool({
     connectionString: connectionString,
   });
